@@ -1,0 +1,25 @@
+# Environment variables (never commit real secrets)
+.env
+.env.local
+.env.*.local
+agentflow-rust/.env
+frontend/.env.local
+
+# Rust
+agentflow-rust/target/
+**/*.rs.bk
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+frontend/next-env.d.ts
+npm-debug.log*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
